@@ -12,7 +12,7 @@ The package currently bundles **Bootstrap 6.0.0-alpha.2**. Use it in a developme
 2. From the QCubed project root, require the development package.
 
    ```sh
-   composer require qcubed-4/plugin-bootstrap6:dev-main
+   composer require qcubed-4/plugin-bootstrap6
    ```
 
 3. Open the Bootstrap 6 examples from QCubed's examples menu. Start with [Forms](examples/forms.php) or [Dialog](examples/dialog.php).
