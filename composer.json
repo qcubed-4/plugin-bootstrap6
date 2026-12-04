@@ -1,0 +1,14 @@
+{
+    "name": "qcubed-4/plugin-bootstrap6",
+    "description": "Bootstrap 6 controls for QCubed-4",
+    "type": "qcubed-library",
+    "autoload": {
+        "psr-4": {
+            "QCubed\\Bootstrap6\\": "src/"
+        }
+    },
+    "extra": {
+        "examples": ["forms.php", "choices.php", "datepicker.php", "range.php", "progress.php", "placeholder.php", "spinner.php", "buttons.php", "alerts.php", "toasts.php", "labels.php", "avatar.php", "nav.php", "navbar.php", "breadcrumb.php", "menu.php", "stepper.php", "accordion.php", "carousel.php", "list_group.php", "dialog.php"],
+        "exampleExtras": {"forms.php":["forms1.tpl.php", "forms2.tpl.php", "forms3.tpl.php", "forms4.tpl.php", "forms5.tpl.php", "forms6.tpl.php", "forms-header.inc.php", "forms-input.inc.php", "forms-footer.inc.php", "forms6.js"], "choices.php":["choices.tpl.php"], "datepicker.php":["datepicker.tpl.php"], "range.php":["range.tpl.php"], "progress.php":["progress.tpl.php"], "placeholder.php":["placeholder.tpl.php", "cat.jpg"], "spinner.php":["spinner.tpl.php"], "buttons.php":["buttons.tpl.php"], "alerts.php":["alerts.tpl.php"], "toasts.php":["toasts.tpl.php"], "dialog.php":["dialog.tpl.php"], "labels.php":["labels.tpl.php"], "avatar.php":["avatar.tpl.php", "cat.jpg"], "navbar.php":["navbar.tpl.php"], "breadcrumb.php":["breadcrumb.tpl.php"], "menu.php":["menu.tpl.php"], "stepper.php":["stepper.tpl.php"], "accordion.php":["accordion.tpl.php"], "carousel.php":["carousel.tpl.php", "cat.jpg", "rhino.jpg", "pig.jpg"]}
+    }
+}
