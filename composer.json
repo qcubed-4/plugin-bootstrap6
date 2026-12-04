@@ -2,6 +2,11 @@
     "name": "qcubed-4/plugin-bootstrap6",
     "description": "Bootstrap 6 controls for QCubed-4",
     "type": "qcubed-library",
+    "keywords": ["qcubed-4", "bootstrap 6"],
+    "license": "MIT",
+    "require": {
+        "php": ">=8.3"
+    },
     "autoload": {
         "psr-4": {
             "QCubed\\Bootstrap6\\": "src/"
